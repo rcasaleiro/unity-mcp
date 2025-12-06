@@ -42,3 +42,4 @@ TestProjects/UnityMCPTests/Assets/Temp/
 *.backup.meta
 
 .wt-origin-main/
+.envrc.local
